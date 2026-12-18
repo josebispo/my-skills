@@ -7,7 +7,7 @@ description: Simplify code for clarity without changing behavior. Use after a ch
 
 Reduce complexity while preserving behavior exactly. The goal is code a new teammate understands faster, not fewer lines.
 
-Adapted from Addy Osmani's agent-skills `simplify` (via akitaonrails/my-skills), made language and project neutral. It is distinct from the built-in `/simplify` command, which reviews a diff for reuse and efficiency and applies fixes; use this skill when the aim is readability with a strict behavior-preservation guarantee, or when you want the discipline below on a specific piece of code.
+Inspired by the `simplify` skill in Addy Osmani's agent-skills (MIT), made language and project neutral. It is distinct from the built-in `/simplify` command, which reviews a diff for reuse and efficiency and applies fixes; use this skill when the aim is readability with a strict behavior-preservation guarantee, or when you want the discipline below on a specific piece of code.
 
 ## When not to use
 

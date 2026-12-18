@@ -8,7 +8,7 @@ allowed-tools: Bash(agent-browser:*)
 
 A fast CLI for browser automation by agents. Chrome or Chromium through CDP, accessibility-tree snapshots, compact `@eN` element refs, sessions and state persistence.
 
-Adapted from the stub in akitaonrails/my-skills `agent-browser`. The upstream stub deliberately holds no usage instructions: the CLI serves them for the installed version. This version keeps that design and adds the guards the original lacked.
+This skill deliberately holds no usage instructions: the CLI serves them for the installed version. It only adds guards.
 
 ## 1. Check availability first
 

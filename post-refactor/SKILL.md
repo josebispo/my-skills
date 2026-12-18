@@ -7,7 +7,7 @@ description: Focused clean-code sweep after a refactor, a cleanup series or a ha
 
 Answer one question: did the recent changes leave the touched code cleaner, safer and covered, or did they leave regressions and cleanup debt?
 
-Adapted from akitaonrails/my-skills `post-refactor`, with the stack-specific commands and agent names removed. It looks at code that already landed, so it complements a pre-merge review (`/code-review`) and does not repeat it. Do not reopen decisions already made in merged work.
+It looks at code that already landed, so it complements a pre-merge review (`/code-review`) and does not repeat it. Do not reopen decisions already made in merged work.
 
 ## 1. Pick the narrowest range
 

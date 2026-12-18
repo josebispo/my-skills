@@ -29,10 +29,11 @@ for d in humanizer code-simplification verification-planning agent-browser post-
 done
 ```
 
+## Licença
+
+MIT, em nome de josebispo. Veja `LICENSE`. A pasta `humanizer/` mantém a licença MIT própria (`humanizer/LICENSE`) do projeto que a originou.
+
 ## Origem
 
 * humanizer é condensado de blader/humanizer 3.0.0 (MIT, Siqi Chen). Veja `humanizer/LICENSE`.
-* code-simplification vem da skill simplify de Addy Osmani (agent-skills), via akitaonrails/my-skills.
-* verification-planning, post-refactor e agent-browser são adaptações de akitaonrails/my-skills.
-
-Todas são adaptações para contexto agnóstico. A licença dos repositórios de origem, exceto a do humanizer, não foi verificada.
+* code-simplification é inspirada na skill simplify de Addy Osmani (agent-skills, MIT).

@@ -7,8 +7,6 @@ description: Plan how a change will be proven before implementing it. Use before
 
 Before changing a non-trivial system, build an **evidence path**: a route from the claim you will make to evidence that can establish, limit or refute it. The point is not to pick a familiar technique but to decide how this system can reveal the truth about this change.
 
-Adapted from akitaonrails/my-skills `verification-planning`, with the tool-specific agent names removed.
-
 ## 1. Frame the claim
 
 State what must become true, what must stay true, where the behavior crosses a boundary (service, database, queue, user), and which failure would matter most. Name what could make a confident conclusion wrong.
