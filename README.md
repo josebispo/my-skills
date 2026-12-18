@@ -4,13 +4,13 @@ Coleção de skills do Claude Code, adaptadas para uso geral, sem depender de um
 
 ## Skills
 
-| Skill | O que faz |
-| --- | --- |
-| humanizer | Reescreve ou revisa texto para que deixe de soar escrito por máquina, sem mudar o que ele diz. Funciona em qualquer idioma. |
-| code-simplification | Simplifica código para ficar mais claro, sem mudar o comportamento. Não serve para caçar bugs nem para reescritas. |
-| verification-planning | Planeja como uma mudança será provada antes de implementá-la, com um caminho de evidência específico do projeto. |
-| agent-browser | Controla um navegador pelo shell com a CLI agent-browser (Chrome via CDP, snapshots da árvore de acessibilidade, refs de elementos). |
-| post-refactor | Varredura de código limpo depois de um refactor ou de vários PRs mergeados: regressões, código morto, helpers duplicados, valores mágicos, docs desatualizadas e testes faltando ou instáveis. |
+| Skill | O que faz | Por que usar |
+| --- | --- | --- |
+| humanizer | Reescreve ou revisa texto para que deixe de soar escrito por máquina, sem mudar o que ele diz. Funciona em qualquer idioma. | Serve a qualquer texto (PR, commit, doc, mensagem), sem depender de projeto, e mantém todas as afirmações do original. Condensada a cerca de 9 KB, então custa pouco contexto quando é carregada. |
+| code-simplification | Simplifica código para ficar mais claro, sem mudar o comportamento. Não serve para caçar bugs nem para reescritas. | Não assume linguagem, framework nem comando de teste. Tem limite claro (comportamento igual, nada de reescrita), o que evita o diff grande que ninguém quer revisar. Cerca de 3,6 KB. |
+| verification-planning | Planeja como uma mudança será provada antes de implementá-la, com um caminho de evidência específico do projeto. | Obriga a decidir a prova antes de codar, então "funciona" deixa de ser opinião. Sem nomes de agentes nem de ferramentas, vale para qualquer stack. Cerca de 3,7 KB. |
+| agent-browser | Controla um navegador pelo shell com a CLI agent-browser (Chrome via CDP, snapshots da árvore de acessibilidade, refs de elementos). | Trabalha com snapshots de texto e refs curtos (`@eN`) em vez de imagem da tela, o que tende a gastar menos token que um navegador dirigido por screenshot. Não medi essa diferença. É só um ponteiro para a CLI, que traz as instruções da versão instalada, então não envelhece nem acopla a skill a um projeto. |
+| post-refactor | Varredura de código limpo depois de um refactor ou de vários PRs mergeados: regressões, código morto, helpers duplicados, valores mágicos, docs desatualizadas e testes faltando ou instáveis. | Olha só o que acabou de entrar, com um intervalo estreito, e não repete a revisão pré-merge. Sem comandos de uma stack específica, então roda em qualquer repositório. Cerca de 4,5 KB. |
 
 ## Instalação
 
